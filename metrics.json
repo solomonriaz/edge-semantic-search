@@ -1,0 +1,32 @@
+{
+  "data": {
+    "documents": 5183,
+    "test_queries": 300,
+    "model": "BAAI/bge-small-en-v1.5"
+  },
+  "bm25": {
+    "ndcg@10": 0.6635,
+    "recall@100": 0.8859,
+    "mrr@10": 0.6316
+  },
+  "dense_float32": {
+    "ndcg@10": 0.7057,
+    "recall@100": 0.9433,
+    "mrr@10": 0.6725
+  },
+  "dense_int8": {
+    "ndcg@10": 0.7064,
+    "recall@100": 0.9433,
+    "mrr@10": 0.6727
+  },
+  "hybrid_rrf": {
+    "ndcg@10": 0.7058,
+    "recall@100": 0.9617,
+    "mrr@10": 0.6734
+  },
+  "index_size_mb": {
+    "float32": 7.96,
+    "int8": 1.99
+  },
+  "encode_corpus_seconds": 64.8
+}
