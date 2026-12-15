@@ -1,5 +1,7 @@
 # edge-semantic-search
 
+[![tests](https://github.com/solomonriaz/edge-semantic-search/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/edge-semantic-search/actions/workflows/tests.yml)
+
 Semantic search that runs in a Cloudflare Worker, and a measured answer to
 whether it beats keyword search. Queries are embedded with
 `bge-small-en-v1.5` through Workers AI, then ranked inside the Worker
@@ -49,6 +51,7 @@ Encoding the 5,183 abstracts took 65 seconds on an Apple M4.
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+pip install pytest && pytest -q   # unit tests, no data needed
 python scripts/download.py   # SciFact into data/
 python evaluate.py           # metrics.json
 python build_index.py        # rebuild the portfolio index
